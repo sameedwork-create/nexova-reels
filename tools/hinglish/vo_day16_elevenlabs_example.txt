@@ -1,0 +1,9 @@
+Meta Ads کیا ہے؟ اسے ایک تین floor کی building سمجھ لیں۔ ||0.55
+سب سے اوپر والی floor، Campaign۔ یہاں آپ اپنا goal چنتے ہیں۔ ||0.28
+جیسے Leads، Sales، یا Traffic۔ ||0.55
+بیچ کی floor، Ad Set۔ یہاں budget، schedule اور audience set ہوتی ہے۔ ||0.45
+اور سب سے نیچے، Ad۔ یہی وہ چیز ہے جو لوگ اصل میں دیکھتے ہیں۔ ||0.28
+Image، video اور text۔ ||0.5
+اگلی بار results خراب آئیں، تو پوچھیں: مسئلہ کس floor میں ہے؟ ||0.4
+Goal میں؟ Audience میں؟ یا ad میں؟ ||0.5
+اسے save کر لیں۔ ||0.0
