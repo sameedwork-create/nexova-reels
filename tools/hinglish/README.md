@@ -19,3 +19,7 @@ Voice: "Hina" (female Urdu, Pakistani accent, voice_id qdco8xGXiMJZ4OMhnmh8), mo
 2. `ffmpeg -i take.mp3 -af silencedetect=noise=-38dB:d=0.22 -f null -` gives row bounds; write them to rows.json ([[a,b],...], see rows_day16_example.json).
 3. `python3 engine/tts_eleven.py DIR take.mp3 rows.json` (DIR/vo_el.txt = rows with `||pause`, see vo_day16_elevenlabs_example.txt) writes vo.wav, vo_lines.json, vo_words.json (keys = the word itself; Urdu-script keys for the reel lookups).
 4. build.py, engine/render.py, engine/audio2.py as before. Day 16 final: 37.4 s, -14.0 LUFS, TP -1.2.
+
+## Day 18 additions (Dec 13)
+- tts_eleven_ts.py: ElevenLabs take plus its own word timestamps (EL_WORDS.json = [[word,start,end],...], "[pause]" tokens split the rows) -> vo.wav, vo_lines.json, vo_words.json with real word times (no silence estimation). Usage: python3 tts_eleven_ts.py DIR TAKE.mp3 EL_WORDS.json PAUSES
+- reel_src_day18_skit.js + build_day18.py: VECTOR skit template with a host character whose mouth follows the voice loudness (ENV at 30 fps), Poppins, iris transitions, desk and prop layout inside the safe zone. build_day18.py also places SFX only inside word gaps and prints any overlap with speech.
