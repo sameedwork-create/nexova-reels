@@ -1,0 +1,7 @@
+Your website is live. Google might not know. ||0.55 ||0.92
+One, crawling. Google's crawlers download text, images and videos from pages they find. ||0.6 ||0.88
+Two, indexing. Google stores it in the Google index, a large database. ||0.6 ||0.88
+Three, serving. Google returns what's relevant to the search. ||0.75 ||0.88
+The catch. Google doesn't guarantee that it will crawl, index, or serve your page. ||0.65 ||0.86
+So check one page. URL Inspection, in Search Console, tells you if it's on Google. ||0.7 ||0.88
+Save this for your next website update. ||0 ||0.88

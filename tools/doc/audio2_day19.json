@@ -1,0 +1,15 @@
+{"total": 36.3,
+ "music": null,
+ "sfx": [
+  {"t": 1.30, "wav": "SFX_50_Mobile_UI_Clicks_pack_34.wav", "db": -19, "pan": 0.0, "max": 0.5, "align": "start"},
+  {"t": 2.80, "wav": "SFX_20_Cinematic_Whooshes_pack_04.wav", "db": -22, "pan": 0.0, "max": 0.7, "align": "start", "fade": 0.2},
+  {"t": 9.78, "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav", "db": -22, "pan": 0.0, "max": 0.6, "align": "start", "fade": 0.2},
+  {"t": 15.52, "wav": "SFX_20_Cinematic_Whooshes_pack_11.wav", "db": -22, "pan": 0.0, "max": 0.6, "align": "start", "fade": 0.2},
+  {"t": 19.85, "wav": "SFX_20_Cinematic_Whooshes_pack_14.wav", "db": -22, "pan": 0.0, "max": 0.6, "align": "start", "fade": 0.2},
+  {"t": 25.78, "wav": "SFX_Bass_Impact_for_editing_00.wav", "db": -13, "pan": 0.0, "max": 1.2, "align": "peak", "fade": 0.5},
+  {"t": 32.50, "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav", "db": -22, "pan": 0.0, "max": 0.6, "align": "start", "fade": 0.2}
+ ],
+ "silence": [],
+ "music_duck_db": -14,
+ "sfx_duck_db": -6,
+ "vo_gain": 1.0}
