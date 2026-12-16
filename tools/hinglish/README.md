@@ -23,3 +23,7 @@ Voice: "Hina" (female Urdu, Pakistani accent, voice_id qdco8xGXiMJZ4OMhnmh8), mo
 ## Day 18 additions (Dec 13)
 - tts_eleven_ts.py: ElevenLabs take plus its own word timestamps (EL_WORDS.json = [[word,start,end],...], "[pause]" tokens split the rows) -> vo.wav, vo_lines.json, vo_words.json with real word times (no silence estimation). Usage: python3 tts_eleven_ts.py DIR TAKE.mp3 EL_WORDS.json PAUSES
 - reel_src_day18_skit.js + build_day18.py: VECTOR skit template with a host character whose mouth follows the voice loudness (ENV at 30 fps), Poppins, iris transitions, desk and prop layout inside the safe zone. build_day18.py also places SFX only inside word gaps and prints any overlap with speech.
+
+## Day 21 additions (Dec 16)
+- reel_src_day21_skit.js + build_day21.py: second VECTOR skit template, deliberately unlike Day 18: Archivo Black + DM Sans, navy/tangerine/mint palette, push-slide transitions behind an ink edge, shop-owner host (bun, glasses, dupatta) mirrored on the right behind a counter, props on the left (wrapProps scales them 1.2x), key metaphor. Same helpers (mouth follows ENV, SFX only in word gaps). Needs logo.png in the reel dir and vo_words.json keys as in the file (Wt throws on a missing word).
+- ur_asr.py rows of the finished mix all read back (Whisper small); English words come back in Urdu script (کزن, آڈس), which is expected.
