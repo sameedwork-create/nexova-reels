@@ -1,0 +1,7 @@
+Price? Location? Delivery? Price? ||0.45 ||0.95
+You're answering the same messages every single day, and typing the same replies again. ||0.60 ||0.88
+Here's a free fix. ||0.45 ||0.88
+Open the WhatsApp Business app and save your three most common answers as quick replies. ||0.50 ||0.86
+Type a slash. Tap one answer. Then tap send. ||0.60 ||0.84
+Still too many messages? A chatbot can take over the simple ones, like price and timing. ||0.65 ||0.88
+Send this to whoever answers price all day. ||0 ||0.88
