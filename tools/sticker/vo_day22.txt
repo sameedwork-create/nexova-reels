@@ -1,0 +1,8 @@
+On Google Ads, a bigger bid isn't a guarantee. ||0.50 ||0.92
+Every time someone searches on Google, an ad auction runs. ||0.55 ||0.88
+Run Google Ads, and your ad can be in that auction. ||0.55 ||0.88
+You set a bid. It's the maximum you're willing to pay for a click. ||0.60 ||0.86
+Maximum. Not a promise. ||0.65 ||0.84
+Google lists six factors that decide if your ad shows, and your bid is only one of them. ||0.65 ||0.88
+Open your campaign. Find your bid. Then look up the other five. ||0.60 ||0.88
+Save this for your next Google Ads meeting. ||0 ||0.88
