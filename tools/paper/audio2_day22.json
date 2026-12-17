@@ -1,0 +1,58 @@
+{
+ "total": 33.0,
+ "music": null,
+ "sfx": [
+  {
+   "t": 3.38,
+   "wav": "SFX_50_Mobile_UI_Clicks_pack_34.wav",
+   "db": -17,
+   "max": 0.2,
+   "fade": 0.05,
+   "align": "peak"
+  },
+  {
+   "t": 11.12,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav",
+   "db": -22,
+   "max": 0.38,
+   "fade": 0.12,
+   "align": "peak"
+  },
+  {
+   "t": 17.75,
+   "wav": "SFX_Bass_Impact_FREE_00.wav",
+   "db": -15,
+   "max": 0.55,
+   "fade": 0.3,
+   "align": "peak"
+  },
+  {
+   "t": 18.14,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_11.wav",
+   "db": -23,
+   "max": 0.33,
+   "fade": 0.12,
+   "align": "peak"
+  },
+  {
+   "t": 23.9,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_14.wav",
+   "db": -22,
+   "max": 0.38,
+   "fade": 0.12,
+   "align": "peak"
+  },
+  {
+   "t": 28.34,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav",
+   "db": -22,
+   "max": 0.36,
+   "fade": 0.12,
+   "align": "peak"
+  }
+ ],
+ "silence": [],
+ "music_duck_db": -14,
+ "sfx_duck_db": -4,
+ "vo_gain": 1.0
+}
