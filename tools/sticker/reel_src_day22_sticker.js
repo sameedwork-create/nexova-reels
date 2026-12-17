@@ -4,7 +4,7 @@
 // Tape labels: black, white Inter Tight 700, zigzag ends. Sound map: whoosh = page toss, pop = first sticker of a page, tick = checklist, one bass impact = stamp; all else silent.
 // Source (Google Ads Help, "How the Google Ads auction works"): auction runs every time someone searches on Google; bid = "the maximum amount you're willing to pay for a click on your ad";
 // six main factors: bid, quality of ads and landing page, Ad Rank thresholds, competitiveness of the auction, context of the person's search, expected impact of assets and other ad formats.
-const INK='#14141c',BLUE='#2f5bff',BLUE2='#8fb0ff',PAPER='#eee8da',WHITE='#fffdf8',GREY='#6b6860',END='#070b1f',LEFT=120,COL=768,TOTAL=33.0;
+const INK='#14141c',BLUE='#2f5bff',BLUE2='#8fb0ff',PAPER='#eee8da',WHITE='#fffdf8',GREY='#6b6860',END='#070b1f',LEFT=120,COL=768,TOTAL=34.4;
 const EDGE=['5px 0','-5px 0','0 5px','0 -5px','4px 4px','-4px 4px','4px -4px','-4px -4px'].map(o=>`drop-shadow(${o} 0 #fff)`).join(' ');
 const SHADOW='drop-shadow(8px 10px 0 rgba(20,20,28,.24))';
 const ACC=(s,c)=>`<span style="font-family:'Instrument Serif';font-style:italic;font-weight:400;font-size:1.2em;letter-spacing:-.01em;color:${c||BLUE}">${s}</span>`;
@@ -134,15 +134,16 @@ function build(){
     stroke(l6.svg,'M '+(LEFT+COL-52)+' '+(ry+46)+' L '+(LEFT+COL-36)+' '+(ry+62)+' L '+(LEFT+COL-8)+' '+(ry+18),{color:BLUE,w:11,t0:r.k,dur:.26,ease:'out'});});
   to(p6,28.12,.45,{x:0,y:2300,r:2},'in');
 
-  // ===== P7 end card (28.5 to 33)
+  // ===== P7 end card (28.4 to 34.4): sell-our-service CTA
   const lg=mk(p7,'abs',{left:LEFT+'px',top:'310px',width:'300px',height:'auto'});const li=document.createElement('img');li.src='logo.png';li.style.cssText='display:block;width:300px;height:auto';lg.appendChild(li);
   to(lg,28.4,TOTAL-28.4,{s:1.08},'lin');
-  n=sticker(p7,'bookmark-simple-fill',680,300,200,BLUE,8);land(n,28.5,{r:8,dr:10});
-  const E=[['SAVE THIS',28.66],['FOR YOUR NEXT',29.22],['GOOGLE ADS',29.82]];let y7=560;
-  E.forEach(([s,t])=>{const sz=fit(s,'Anton','400',COL,120);const e=T(p7,s,{y:y7,size:sz,font:'Anton',wt:'400',color:'#fff'});slam(e,t,6);y7+=Math.round(sz*1.04);});
-  const ms=fit('meeting.','Instrument Serif','400',COL,190,'italic');const me=T(p7,'meeting.',{y:y7-6,size:ms,font:'Instrument Serif',wt:'400',color:BLUE2,css:{fontStyle:'italic'}});slam(me,30.54,8);
-  const ul7=mk(p7,'abs',{left:LEFT+'px',top:(y7+Math.round(ms*1.05))+'px',width:COL+'px',height:'8px',background:BLUE});wipe(ul7,30.9,.55,'right');
-  const ct=T(p7,'nexovamedia1@gmail.com  |  +92 322 2614169',{y:y7+Math.round(ms*1.05)+50,size:30,wt:'700',color:'#fff',align:'center'});write(ct,31.1,1.2,'lin');
+  n=sticker(p7,'chat-circle-dots-fill',680,300,200,BLUE,8);land(n,28.5,{r:8,dr:10});
+  const E=[['WANT US TO RUN',28.60],['YOUR GOOGLE ADS?',29.40]];let y7=620;
+  E.forEach(([s,t])=>{const sz=fit(s,'Anton','400',COL-40,120);const e=T(p7,s,{y:y7,size:sz,font:'Anton',wt:'400',color:'#fff'});slam(e,t,6);y7+=Math.round(sz*1.08);});
+  const ms=fit('Message us.','Instrument Serif','400',COL-60,190,'italic');const me=T(p7,'Message us.',{y:y7+6,size:ms,font:'Instrument Serif',wt:'400',color:BLUE2,css:{fontStyle:'italic'}});slam(me,30.40,8);
+  const ul7=mk(p7,'abs',{left:LEFT+'px',top:(y7+Math.round(ms*1.12))+'px',width:COL+'px',height:'8px',background:BLUE});wipe(ul7,31.0,.55,'right');
+  const sv=T(p7,'Meta Ads  \u00b7  Google Ads  \u00b7  SEO  \u00b7  Websites  \u00b7  AI chatbots',{y:y7+Math.round(ms*1.12)+52,size:29,wt:'600',color:BLUE2,align:'center'});write(sv,31.35,0.9,'lin');
+  const ct=T(p7,'nexovamedia1@gmail.com  |  +92 322 2614169',{y:y7+Math.round(ms*1.12)+118,size:32,wt:'700',color:'#fff',align:'center'});write(ct,32.35,1.0,'lin');
 
   to(jolt,0,TOTAL,{s:1.04},'lin');   // slow push so no page sits static
   flushBumps();
