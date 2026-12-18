@@ -1,0 +1,7 @@
+Ad par click aaya. Phir? Kisi ne kuch khareeda, ya bas dekh kar chala gaya?
+Is ka jawab hai: Meta Pixel.
+Meta ke docs ke mutabiq, yeh website par lagne wala ek chhota code hai, jo visitor ki activity track karta hai.
+Visitor ka action, jaise Purchase, AddToCart ya Lead, event kehlata hai.
+Aaj ka check. Apni website ka ek page kholein, phir Events Manager mein dekhein. PageView aaya?
+Toh Pixel sahi laga hai.
+Meta Ads chalwane hain? Nexova Media ko message karein.
