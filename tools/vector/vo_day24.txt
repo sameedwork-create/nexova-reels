@@ -1,0 +1,8 @@
+A hundred people saw your Google ad. Five clicked it. ||0.40 ||0.92
+Four words in your report explain it. ||0.45 ||0.92
+Impressions. How often your ad is shown. ||0.35 ||0.90
+Clicks. Each time someone clicks your ad. ||0.40 ||0.90
+Click-through rate. Clicks divided by impressions. So five clicks on a hundred impressions? That's five percent. ||0.40 ||0.92
+Average cost per click. Take the total cost of your clicks and divide it by the number of clicks. Two clicks, twenty and forty cents? That's thirty cents. ||0.45 ||0.93
+Today, open your campaigns and read four columns, left to right. Seen. Clicked. Ratio. Price. ||0.45 ||0.93
+Save this for your next report. ||0 ||0.92
