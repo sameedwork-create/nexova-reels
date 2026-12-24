@@ -1,0 +1,6 @@
+A chatbot isn't a salesperson. It's a receptionist that works at three AM. ||0.40 ||0.92
+It answers from what you give it. Hours. Prices. Your address. ||0.40 ||0.92
+So it can answer the question you keep answering. It can't calm an angry customer, or close a custom order. ||0.45 ||0.92
+WhatsApp's business policy says you may use automation inside the twenty-four-hour window. It also lists a human handoff, as an escalation path. ||0.45 ||0.92
+Today, scroll your last chats. Circle each question you answered twice. That's the bot's job. The rest stays yours. ||0.45 ||0.93
+Save this before you buy a chatbot. ||0 ||0.92
