@@ -19,3 +19,9 @@ Checks that mattered: hand-check every scene start has a word on screen (no empt
 - build_audio_day27.py: SFX map (clicks and bass hits only inside silent gaps, checked against the voice's own silence, not only word times). day27_vo_lines.json / day27_vo_words.json: rows and word times from ElevenLabs "Hina" take 1 (tts_eleven_ts.py, pauses 0.40,0.30,0.30,0.38,0.32,0.38,0.35).
 - Voice check that worked: ElevenLabs Scribe (creative_attach_reference_file with the take URL, then creative_transcribe_audio on the same flow) transcribed the take word for word. Whisper small misses some Urdu words; Scribe is the better check.
 - Render: python3 engine/render.py video d27 39.4 8.4 17.46 24.08 30.3 33.72, then python3 engine/audio2.py d27.
+
+## Day 31 (Dec 26, 2026): Google KPI 2, conversions, conversion rate, cost per conversion (English KINETIC, third use of this style)
+- reel_src_day31_kinetic_english_google_conversions.js: new palette (riso teal #0b7a75, riso pink #ff6b9a, cream, ink), same helpers plus a global DY offset that moves light scenes down into the middle of the safe zone, a push-in (scale 1.035) on every field so nothing freezes, and a shape-drawn division sign. One authored moment: a circular pink flood from the numeral when "5%" lands (clip-path circle with EASE.expo). Frame 0 is the claim (inverse-video hook). Keep big numerals inside x 120 to 888 (5% at 460 px, not 560).
+- build_audio_day31.py: SFX map with the overlap check against the voice envelope. day31_vo.txt (tts2.py rows, af_heart) and day31_vo_words.json (Parakeet word times).
+- Render: python3 engine/render.py video d31 38.4 1.90 4.04 5.88 11.24 15.50 19.46 23.80 26.62 28.20 33.30, then python3 engine/audio2.py d31. Final mix -14 LUFS, true peak -1.1 dBFS after the AAC encode.
+- Checks that mattered: the end-card descriptor line must stay on one line (two lines collided with the contact line); ASR of the final mix read every word.

@@ -1,0 +1,13 @@
+A thousand clicks cost you money. ||0.26 ||0.93
+Did even one turn into a call? ||0.42 ||0.92
+Three numbers can tell you. ||0.46 ||0.92
+Conversions. ||0.22 ||0.86
+The actions you told Google to count. A call, a form, a sale. ||0.44 ||0.94
+Conversion rate. ||0.22 ||0.86
+Conversions divided by ad interactions. ||0.24 ||0.93
+Google's example: fifty from a thousand is five percent. ||0.46 ||0.9
+Cost per conversion. ||0.22 ||0.86
+Total cost, divided by conversions. ||0.3 ||0.93
+Say a hundred dollars bought fifty conversions. Two dollars each. ||0.46 ||0.9
+Open Google Ads. Find Conversions. Zero? Check tracking first. ||0.46 ||0.93
+Save this, so the next thousand clicks mean something. ||0 ||0.91
