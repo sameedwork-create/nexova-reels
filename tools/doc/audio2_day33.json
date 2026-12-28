@@ -1,0 +1,82 @@
+{
+ "total": 36.9,
+ "music": null,
+ "sfx": [
+  {
+   "t": 2.62,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_04.wav",
+   "db": -22,
+   "pan": 0.0,
+   "max": 0.45,
+   "fade": 0.18,
+   "align": "start"
+  },
+  {
+   "t": 9.8,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav",
+   "db": -22,
+   "pan": 0.0,
+   "max": 0.48,
+   "fade": 0.18,
+   "align": "start"
+  },
+  {
+   "t": 12.5,
+   "wav": "SFX_50_Mobile_UI_Clicks_pack_12.wav",
+   "db": -18,
+   "pan": -0.1,
+   "max": 0.07,
+   "fade": 0.03,
+   "align": "peak"
+  },
+  {
+   "t": 14.82,
+   "wav": "SFX_50_Mobile_UI_Clicks_pack_30.wav",
+   "db": -19,
+   "pan": 0.1,
+   "max": 0.07,
+   "fade": 0.03,
+   "align": "peak"
+  },
+  {
+   "t": 20.12,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_11.wav",
+   "db": -22,
+   "pan": 0.0,
+   "max": 0.4,
+   "fade": 0.16,
+   "align": "start"
+  },
+  {
+   "t": 25.57,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_14.wav",
+   "db": -22,
+   "pan": 0.0,
+   "max": 0.52,
+   "fade": 0.18,
+   "align": "start"
+  },
+  {
+   "t": 28.97,
+   "wav": "SFX_Bass_Impact_FREE_00.wav",
+   "db": -11,
+   "pan": 0.0,
+   "max": 0.42,
+   "fade": 0.12,
+   "align": "peak"
+  },
+  {
+   "t": 31.9,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav",
+   "db": -22,
+   "pan": 0.0,
+   "max": 0.48,
+   "fade": 0.18,
+   "align": "start"
+  }
+ ],
+ "silence": [],
+ "music_duck_db": -14,
+ "sfx_duck_db": -6,
+ "vo_gain": 1.0
+}

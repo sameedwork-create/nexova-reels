@@ -1,0 +1,9 @@
+Three things decide whether your Meta ad wins. ||0.5 ||0.92
+Every time Meta can show someone an ad, it runs an auction, and only ads aimed at that person compete. ||0.55 ||0.88
+The highest total value wins. ||0.5 ||0.88
+One. Your bid. What you'd pay. ||0.45 ||0.88
+Two. Estimated action rates. Is this person likely to engage, or convert? ||0.45 ||0.88
+Three. Ad quality. That includes feedback from people who view or hide the ad. ||0.6 ||0.88
+So a more relevant ad can beat a higher bid. ||0.55 ||0.86
+Then check ad relevance diagnostics. ||0.55 ||0.88
+Save this for your next ad review. ||0 ||0.88
