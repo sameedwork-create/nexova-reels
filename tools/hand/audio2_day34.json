@@ -1,0 +1,58 @@
+{
+ "total": 36.52,
+ "music": null,
+ "sfx": [
+  {
+   "t": 5.758,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav",
+   "db": -22,
+   "max": 0.3,
+   "fade": 0.1,
+   "align": "peak"
+  },
+  {
+   "t": 13.122,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_11.wav",
+   "db": -22,
+   "max": 0.3,
+   "fade": 0.1,
+   "align": "peak"
+  },
+  {
+   "t": 19.656,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_14.wav",
+   "db": -22,
+   "max": 0.3,
+   "fade": 0.1,
+   "align": "peak"
+  },
+  {
+   "t": 23.848,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_09.wav",
+   "db": -22,
+   "max": 0.3,
+   "fade": 0.1,
+   "align": "peak"
+  },
+  {
+   "t": 27.56,
+   "wav": "SFX_20_Cinematic_Whooshes_pack_11.wav",
+   "db": -22,
+   "max": 0.3,
+   "fade": 0.1,
+   "align": "peak"
+  },
+  {
+   "t": 32.031,
+   "wav": "SFX_Bass_Impact_FREE_00.wav",
+   "db": -17,
+   "max": 0.3,
+   "fade": 0.2,
+   "align": "peak"
+  }
+ ],
+ "silence": [],
+ "music_duck_db": -14,
+ "sfx_duck_db": -4,
+ "vo_gain": 1.0
+}
