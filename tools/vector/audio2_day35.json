@@ -1,0 +1,10 @@
+{"total":34.52,"music":null,"sfx":[
+{"t":2.94,"wav":"SFX_20_Cinematic_Whooshes_pack_04.wav","db":-23,"max":0.28,"fade":0.1,"align":"start"},
+{"t":9.73,"wav":"SFX_20_Cinematic_Whooshes_pack_09.wav","db":-23,"max":0.28,"fade":0.1,"align":"start"},
+{"t":14.42,"wav":"SFX_20_Cinematic_Whooshes_pack_11.wav","db":-24,"max":0.26,"fade":0.1,"align":"start"},
+{"t":19.80,"wav":"SFX_20_Cinematic_Whooshes_pack_14.wav","db":-24,"max":0.2,"fade":0.08,"align":"start"},
+{"t":19.97,"wav":"SFX_Bass_Impact_for_editing_00.wav","db":-20,"max":0.2,"fade":0.1,"align":"start"},
+{"t":26.25,"wav":"SFX_20_Cinematic_Whooshes_pack_04.wav","db":-24,"max":0.28,"fade":0.1,"align":"start"},
+{"t":31.40,"wav":"SFX_20_Cinematic_Whooshes_pack_11.wav","db":-25,"max":0.2,"fade":0.08,"align":"start"},
+{"t":31.47,"wav":"SFX_Bass_Impact_FREE_00.wav","db":-18,"max":0.26,"fade":0.12,"align":"start"}
+],"silence":[],"music_duck_db":0,"sfx_duck_db":0,"vo_gain":1.0}

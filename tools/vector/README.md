@@ -14,3 +14,9 @@ Setup
 2. Copy reel_src to /home/claude/reel/dN/reel_src.js, run tts2.py, run build_day24.py (edit its paths and M), render stills, then `python3 engine/render.py video dN <total> <cuts>`, then `python3 engine/audio2.py dN`.
 3. Final: `ffmpeg -i final.mp4 -af alimiter=limit=0.79:level=disabled -c:v libx264 ... dayNN.mp4` (see the playbook), true peak stays under -1 dBFS.
 Lessons: whole safe-zone layouts need the last line (source) at y 1176 to 1241; two-line sources at 26 px fit 46 characters; a long scene with one box needs a second diagram step (the CPC scene got a fraction diagram) or it looks empty for 5 s.
+
+# Day 35 (Dec 30 2026): VECTOR diagram, English, "what is a marketing funnel"
+Third VECTOR diagram look, no character: tomato / bone / aqua / periwinkle flat scenes, navy ink #0f1b33 8 px outlines and hard shadows, Bowlby One (caps display) + JetBrains Mono 700 (labels, sources). Funnel tiers keep one colour each across scenes (SEE sky, LOOK lemon, ASK orange, BUY green). Source: Amazon Ads, "What is a Marketing Funnel?" (definition quoted, under 15 words); all numbers (100, 40, 4, 2) are labelled illustrative.
+Files: reel_src_day35_vector_funnel.js (placeholders __WT__ word times, __CUTS__ scene cuts), build_day35.py (fills them from vo_words.json and vo_lines.json), vo_day35.txt, audio2_day35.json (SFX only inside the gaps between voice rows, checked against vo.wav).
+Fonts: npm i @fontsource/bowlby-one @fontsource/jetbrains-mono, copy latin 400 (Bowlby) and 700, 800 (JetBrains Mono) woff2 into /home/claude/fonts and add @font-face lines to fonts.css.
+Helpers new here: tier() (funnel trapezoid with label and icon), dotP() (people dots), pill() with ink border. Lessons: Bowlby has no bold, never ask for weight 700; BONE on tomato is under 3:1 so small notes use INK; keep dots from piling by fading them over the first third of their fall.

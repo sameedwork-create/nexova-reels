@@ -1,0 +1,7 @@
+Your ad got clicks. Nobody bought. Where'd they go? ||0.50 ||0.93
+Amazon Ads defines a funnel as the purchase cycle consumers go through, from awareness to loyalty. ||0.45 ||0.92
+In plain words, four steps. They see you. They look. They ask. They buy. ||0.50 ||0.92
+Picture a hundred people. Forty look. Four ask. Two buy. Made-up numbers. ||0.55 ||0.90
+Nine in ten leave between looking and asking. Fix that step before you pay for more clicks. ||0.50 ||0.92
+Today, write your four steps. Count who reaches each. Circle the biggest drop. ||0.50 ||0.93
+Save this before your next ad. ||0 ||0.92
