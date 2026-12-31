@@ -1,0 +1,8 @@
+Aaj 31 December. Ad account ke teen check, abhi karein.
+Ek: card. Expiry date dekhein, backup payment method add karein.
+Meta ke mutabiq, payment fail ho, to ads ruk jaate hain.
+Do: log. Admin kaun hai? Admin payment method edit kar sakta hai.
+Jo ab saath nahin, uska access hata dein.
+Teen: toggle. Neela matlab on, grey matlab off.
+Jo band hona chahiye, kya woh neela hai?
+Card, log, toggle. Save kar lein, aaj hi dekhein.
