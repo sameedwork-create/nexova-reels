@@ -1,0 +1,9 @@
+One number for twenty twenty-seven: what each customer cost you. ||0.32 ||0.98
+Not likes. ||0.16 ||0.92
+Not clicks. ||0.16 ||0.92
+Not messages. ||0.36 ||0.94
+Take your ad spend and divide it by the people who actually paid. ||0.34 ||0.99
+Say ten thousand rupees bought five customers. ||0.26 ||0.97
+That's two thousand each. ||0.44 ||0.92 ||1.5
+Work it out for last month. ||0.26 ||0.98
+Save this. ||0 ||0.94

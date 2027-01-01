@@ -25,3 +25,8 @@ Checks that mattered: hand-check every scene start has a word on screen (no empt
 - build_audio_day31.py: SFX map with the overlap check against the voice envelope. day31_vo.txt (tts2.py rows, af_heart) and day31_vo_words.json (Parakeet word times).
 - Render: python3 engine/render.py video d31 38.4 1.90 4.04 5.88 11.24 15.50 19.46 23.80 26.62 28.20 33.30, then python3 engine/audio2.py d31. Final mix -14 LUFS, true peak -1.1 dBFS after the AAC encode.
 - Checks that mattered: the end-card descriptor line must stay on one line (two lines collided with the contact line); ASR of the final mix read every word.
+
+## Day 37 (Jan 1, 2027): cost per real customer (English KINETIC, fourth use of this style)
+- reel_src_day37_kinetic_english_cost_per_customer.js: new palette (lilac #bba7ff, signal green #17b26a, cream, ink), same helpers plus strike() (a bar that draws left to right across a word) and per-scene DY offsets. Authored moment: a lilac circular flood from the numeral when "2,000" lands. No sourced number: the example (Rs 10,000 / 5 customers = Rs 2,000) is labelled "Our example. Not a client result."
+- build_audio_day37.py: SFX map (cut ticks in silent gaps, strike ticks, two bass hits) with the overlap check against the voice envelope. day37_vo.txt (tts2.py rows, af_heart) and day37_vo_words.json (Parakeet word times).
+- Render: python3 engine/render.py video d37 19.9 1.98 3.90 7.16 11.38 14.44 16.10 17.94, then python3 engine/audio2.py d37. Final mix -14.0 LUFS, true peak -1.1 dBFS after the AAC encode, no freeze of 1.0 s or more.
