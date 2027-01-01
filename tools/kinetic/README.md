@@ -30,3 +30,9 @@ Checks that mattered: hand-check every scene start has a word on screen (no empt
 - reel_src_day37_kinetic_english_cost_per_customer.js: new palette (lilac #bba7ff, signal green #17b26a, cream, ink), same helpers plus strike() (a bar that draws left to right across a word) and per-scene DY offsets. Authored moment: a lilac circular flood from the numeral when "2,000" lands. No sourced number: the example (Rs 10,000 / 5 customers = Rs 2,000) is labelled "Our example. Not a client result."
 - build_audio_day37.py: SFX map (cut ticks in silent gaps, strike ticks, two bass hits) with the overlap check against the voice envelope. day37_vo.txt (tts2.py rows, af_heart) and day37_vo_words.json (Parakeet word times).
 - Render: python3 engine/render.py video d37 19.9 1.98 3.90 7.16 11.38 14.44 16.10 17.94, then python3 engine/audio2.py d37. Final mix -14.0 LUFS, true peak -1.1 dBFS after the AAC encode, no freeze of 1.0 s or more.
+
+### Day 37 v2 (Jan 1, 2027, the version that was approved): clarity cut
+- Sameed asked for it to be clearer. Changes: one idea (cost per customer), hook = plain question with a promise ("What did each customer cost you? Work it out in 3 steps."), three numbered step cards with a 3-segment progress bar, the name of the number, then the example as a stacked labelled sum (Rs 10,000 / 5 = Rs 2,000) and a plain restatement. The circular flood was dropped for a simple wipe-in answer block.
+- reel_src_day37_v2_kinetic_english_cost_per_customer_3_steps.js, build_audio_day37_v2.py, day37_v2_vo.txt, day37_v2_vo_words.json.
+- Render: python3 engine/render.py video d37b 27.4 3.70 6.02 8.56 11.38 13.42 17.55 21.00 23.95 25.45, then python3 engine/audio2.py d37b. Final mix -14.0 LUFS, true peak -1.2 dBFS, no freeze of 1.0 s or more.
+- Lesson: give each scene its first word (or a progress bar plus the word within 0.02 s) at the cut; keep content inside y 250 to 1500.

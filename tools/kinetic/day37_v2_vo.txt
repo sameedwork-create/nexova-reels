@@ -1,0 +1,9 @@
+What did each customer cost you? Work it out in three steps. ||0.40 ||0.95
+Step one. Add up your ad spend. ||0.36 ||0.94
+Step two. Count the people who paid. ||0.36 ||0.94
+Step three. Divide spend by customers. ||0.30 ||0.94
+That's your cost per customer. ||0.46 ||0.94
+Example. Ten thousand rupees spent. Five people paid. ||0.42 ||0.93
+Ten thousand divided by five is two thousand. ||0.40 ||0.93
+Each customer cost you two thousand rupees. ||0.50 ||0.93
+Try it on last month. Save this. ||0 ||0.94
